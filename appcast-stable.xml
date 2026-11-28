@@ -1523,5 +1523,37 @@
                 <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
             </enclosure>
         </item>
+        <item>
+            <title>Version 1.0.31</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Changed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Hidden groups stay hidden:</b> a group you hide now also leaves All Channels, search, the TV Guide and channel zapping, the same as a channel you hide. Channel numbers from your provider don't change; Manage Groups still lists hidden groups so you can show them again. Favorites keep their channels.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Sat, 28 Nov 2026 13:52:39 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.31/Observio-1.0.31-arm64.dmg" sparkle:version="1320" sparkle:shortVersionString="1.0.31" length="72397022" type="application/octet-stream" sparkle:edSignature="Q2LTaJ9FTEQb7j6RSqW3A/yjKnc9GvSoCFQkXNr89WUFV18t7pM88c/v5BaGMymCi+e+zXXPW1IPLAFpAtT0BQ==">
+                <sparkle:hardwareRequirement>arch=arm64</sparkle:hardwareRequirement>
+            </enclosure>
+        </item>
+        <item>
+            <title>Version 1.0.31</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Changed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Hidden groups stay hidden:</b> a group you hide now also leaves All Channels, search, the TV Guide and channel zapping, the same as a channel you hide. Channel numbers from your provider don't change; Manage Groups still lists hidden groups so you can show them again. Favorites keep their channels.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Sat, 28 Nov 2026 13:52:39 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.31/Observio-1.0.31-x86_64.dmg" sparkle:version="1320" sparkle:shortVersionString="1.0.31" length="74307969" type="application/octet-stream" sparkle:edSignature="Ejvi+VUISbL8LCDMdcTeenwE3x/eiUNsvCPs57NVh8ZoM0pK6Qg+NlWhBGDkV3wlJYzYWnhsxNO4aXAjobfJBw==">
+                <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
+            </enclosure>
+        </item>
     </channel>
 </rss>
