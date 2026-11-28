@@ -1481,5 +1481,47 @@
                 <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
             </enclosure>
         </item>
+        <item>
+            <title>Version 1.0.30</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Improved</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>TV Guide:</b> scrolling and gliding through the guide is smoother: each title and symbol is laid out once instead of on every frame.</li>
+    <li><b>Days beside the schedule:</b> today is a small red dot under the date (TV Mode and the player's Guide tab), so the day you're looking at stands out.</li>
+  </ul>
+  <h3 style="margin:8px 0 4px;">Fixed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Hidden groups:</b> hiding the group you're watching (Manage Groups, a restore or sync) now moves to the first visible group instead of staying on the hidden one.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Sat, 28 Nov 2026 06:32:08 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.30/Observio-1.0.30-arm64.dmg" sparkle:version="1310" sparkle:shortVersionString="1.0.30" length="72398639" type="application/octet-stream" sparkle:edSignature="Et7VCv0LZOTNd90D7699BzvgKdMzzOswYnJ12/QiXojJVFhNargWgy2qg7OgJ81qYEe9xiAQZlU9gvvl8WOcBQ==">
+                <sparkle:hardwareRequirement>arch=arm64</sparkle:hardwareRequirement>
+            </enclosure>
+        </item>
+        <item>
+            <title>Version 1.0.30</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Improved</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>TV Guide:</b> scrolling and gliding through the guide is smoother: each title and symbol is laid out once instead of on every frame.</li>
+    <li><b>Days beside the schedule:</b> today is a small red dot under the date (TV Mode and the player's Guide tab), so the day you're looking at stands out.</li>
+  </ul>
+  <h3 style="margin:8px 0 4px;">Fixed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Hidden groups:</b> hiding the group you're watching (Manage Groups, a restore or sync) now moves to the first visible group instead of staying on the hidden one.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Sat, 28 Nov 2026 06:32:08 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.30/Observio-1.0.30-x86_64.dmg" sparkle:version="1310" sparkle:shortVersionString="1.0.30" length="74306196" type="application/octet-stream" sparkle:edSignature="gE8GoEZqBr4INZcZJd98X0qhiUYrPR4hrLAAYMvxiQzSE+n7/pPOBQIrtKJxVu745n0fYavkGkG173DFDZFhBA==">
+                <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
+            </enclosure>
+        </item>
     </channel>
 </rss>
