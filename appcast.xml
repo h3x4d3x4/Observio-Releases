@@ -1555,5 +1555,37 @@
                 <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
             </enclosure>
         </item>
+        <item>
+            <title>Version 1.0.32</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Fixed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Volume and seek bars in the player window:</b> dragging the volume slider, or the progress bar in films and series, no longer moves the whole window. Dragging the picture still moves it.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Sun, 29 Nov 2026 19:15:37 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.32/Observio-1.0.32-arm64.dmg" sparkle:version="1330" sparkle:shortVersionString="1.0.32" length="72397134" type="application/octet-stream" sparkle:edSignature="88Wd+sb3+iJhet6bIHdvL0uLOwhRdtdKGnjW7HEfBXudcWJ4FuxVkpCo3lt4k5j1pHOlwCJ5jKJFG4ptGN8KDQ==">
+                <sparkle:hardwareRequirement>arch=arm64</sparkle:hardwareRequirement>
+            </enclosure>
+        </item>
+        <item>
+            <title>Version 1.0.32</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Fixed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Volume and seek bars in the player window:</b> dragging the volume slider, or the progress bar in films and series, no longer moves the whole window. Dragging the picture still moves it.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Sun, 29 Nov 2026 19:15:37 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.32/Observio-1.0.32-x86_64.dmg" sparkle:version="1330" sparkle:shortVersionString="1.0.32" length="74314116" type="application/octet-stream" sparkle:edSignature="DX9KhgukXMblx87a+W0cWqEgGmm8LeWGNkVtLkXbRRH+ucwyhCz4X3PdL7cPR6gsJoDhbf9yOh4vPSTc+I4WDQ==">
+                <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
+            </enclosure>
+        </item>
     </channel>
 </rss>
