@@ -1619,5 +1619,65 @@
                 <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
             </enclosure>
         </item>
+        <item>
+            <title>Version 1.0.34</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Changed: TV Mode</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Live TV puts the picture first:</b> Live TV plays the channel you watched last, full screen, with the channel list over it. Rest on a channel and its schedule opens beside it, with a row of days to go back through catch-up (you can turn that off in Settings). Choosing Live TV while watching from the start or a past programme goes back to live.</li>
+    <li><b>The TV Guide has a row of chips:</b> pick a group, what's on now (films, sport, news…) or a day without leaving the guide. Watch, Record and More sit under the programme details, and the guide always shows whole rows.</li>
+    <li><b>Return during playback opens a two-row menu:</b> places (TV Guide, Channels, Favorites, History, Search, Recordings) and your recent channels with what's on, then Audio, Subtitles, Picture, AI Upscaling, From Start, Remind Me, Sleep Timer and More. Hold Return on a tile for its options. Options is now one sheet with tabs.</li>
+    <li><b>Settings fill the window:</b> categories with a summary on the left, their settings on the right, each with a line that says what it does. Everything works by keyboard and by mouse.</li>
+    <li><b>Movies and Series:</b> a category column with counts, six posters across in whole rows, the details of the focused title above them, and More Like This on a film's page.</li>
+    <li><b>One look for focus:</b> the focused item is white everywhere; a selected chip or category is grey with blue text and a check.</li>
+  </ul>
+  <h3 style="margin:12px 0 4px;">Fixed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li>Paging through a list (Page Up/Down) no longer lands on an action that runs at once, such as Hide Channel or Stop Recording.</li>
+    <li>Picking a group in the channel list over the picture shows that group's channels; the first rows could still show the group you came from.</li>
+    <li>The PIN prompt for a locked channel closes on Cancel, Esc and the right PIN; it used to stay on screen.</li>
+    <li>In TV Mode, a TV Guide with no guide information answers the arrow keys straight away.</li>
+    <li>Live TV no longer starts a channel from a group you hid.</li>
+    <li>Live TV with nothing to play says why (all hidden, all locked, or none yet) and opens the page that fixes it.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Fri, 04 Dec 2026 15:58:37 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.34/Observio-1.0.34-arm64.dmg" sparkle:version="1350" sparkle:shortVersionString="1.0.34" length="80279706" type="application/octet-stream" sparkle:edSignature="ckHLH4QpVdM4Cx3ybtoQ8wZismFv4RatQAoJtHkXzZQGVruYKqfCJxLsfVO3cjAWcH9/V2EZdlTvq6D3WFrRAQ==">
+                <sparkle:hardwareRequirement>arch=arm64</sparkle:hardwareRequirement>
+            </enclosure>
+        </item>
+        <item>
+            <title>Version 1.0.34</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Changed: TV Mode</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Live TV puts the picture first:</b> Live TV plays the channel you watched last, full screen, with the channel list over it. Rest on a channel and its schedule opens beside it, with a row of days to go back through catch-up (you can turn that off in Settings). Choosing Live TV while watching from the start or a past programme goes back to live.</li>
+    <li><b>The TV Guide has a row of chips:</b> pick a group, what's on now (films, sport, news…) or a day without leaving the guide. Watch, Record and More sit under the programme details, and the guide always shows whole rows.</li>
+    <li><b>Return during playback opens a two-row menu:</b> places (TV Guide, Channels, Favorites, History, Search, Recordings) and your recent channels with what's on, then Audio, Subtitles, Picture, AI Upscaling, From Start, Remind Me, Sleep Timer and More. Hold Return on a tile for its options. Options is now one sheet with tabs.</li>
+    <li><b>Settings fill the window:</b> categories with a summary on the left, their settings on the right, each with a line that says what it does. Everything works by keyboard and by mouse.</li>
+    <li><b>Movies and Series:</b> a category column with counts, six posters across in whole rows, the details of the focused title above them, and More Like This on a film's page.</li>
+    <li><b>One look for focus:</b> the focused item is white everywhere; a selected chip or category is grey with blue text and a check.</li>
+  </ul>
+  <h3 style="margin:12px 0 4px;">Fixed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li>Paging through a list (Page Up/Down) no longer lands on an action that runs at once, such as Hide Channel or Stop Recording.</li>
+    <li>Picking a group in the channel list over the picture shows that group's channels; the first rows could still show the group you came from.</li>
+    <li>The PIN prompt for a locked channel closes on Cancel, Esc and the right PIN; it used to stay on screen.</li>
+    <li>In TV Mode, a TV Guide with no guide information answers the arrow keys straight away.</li>
+    <li>Live TV no longer starts a channel from a group you hid.</li>
+    <li>Live TV with nothing to play says why (all hidden, all locked, or none yet) and opens the page that fixes it.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Fri, 04 Dec 2026 15:58:37 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.34/Observio-1.0.34-x86_64.dmg" sparkle:version="1350" sparkle:shortVersionString="1.0.34" length="82229990" type="application/octet-stream" sparkle:edSignature="SJZdqeh9fV+e9K35NQRYLp+lx8yDDi7/ejpKCQNgcSElXx7iAed3+pNCJdFi/QZIrGYIstaaPlirxQgyWHD7Dg==">
+                <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
+            </enclosure>
+        </item>
     </channel>
 </rss>
