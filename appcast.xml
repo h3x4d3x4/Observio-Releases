@@ -1679,5 +1679,51 @@
                 <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
             </enclosure>
         </item>
+        <item>
+            <title>Version 1.0.35</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Changed: TV Mode</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Programme details open in place:</b> when a description is longer than three lines, the details card ends with "More…". Press Return (or click) to read it all, scroll with the arrows or Page Up/Down, and press Escape to close it.</li>
+    <li><b>Tiles that can't be used say why:</b> in the menu during playback, From Start shows "No catch-up" or "No guide" and Remind Me shows "Nothing next" instead of a dimmed time.</li>
+    <li><b>Lists fade at the bottom only while there is more below,</b> so the last row is always fully visible.</li>
+    <li><b>Buffer explains itself:</b> "How much of the stream is held before it plays."</li>
+  </ul>
+  <h3 style="margin:12px 0 4px;">Fixed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li>With every group hidden, Live TV and the TV Guide say so and point to Settings › Guide &amp; Channels; the message goes away as soon as you show a group again.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Fri, 04 Dec 2026 20:59:37 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.35/Observio-1.0.35-arm64.dmg" sparkle:version="1360" sparkle:shortVersionString="1.0.35" length="80292236" type="application/octet-stream" sparkle:edSignature="zItNjl0M/vvVPmYxWPxXqoDxiBGlhDst7MPKCSDzp55JFhxDomWWQo1GOVbRd2O6ZgO3LbOa5qbkd0gjRoRlCg==">
+                <sparkle:hardwareRequirement>arch=arm64</sparkle:hardwareRequirement>
+            </enclosure>
+        </item>
+        <item>
+            <title>Version 1.0.35</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Changed: TV Mode</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Programme details open in place:</b> when a description is longer than three lines, the details card ends with "More…". Press Return (or click) to read it all, scroll with the arrows or Page Up/Down, and press Escape to close it.</li>
+    <li><b>Tiles that can't be used say why:</b> in the menu during playback, From Start shows "No catch-up" or "No guide" and Remind Me shows "Nothing next" instead of a dimmed time.</li>
+    <li><b>Lists fade at the bottom only while there is more below,</b> so the last row is always fully visible.</li>
+    <li><b>Buffer explains itself:</b> "How much of the stream is held before it plays."</li>
+  </ul>
+  <h3 style="margin:12px 0 4px;">Fixed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li>With every group hidden, Live TV and the TV Guide say so and point to Settings › Guide &amp; Channels; the message goes away as soon as you show a group again.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Fri, 04 Dec 2026 20:59:37 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.35/Observio-1.0.35-x86_64.dmg" sparkle:version="1360" sparkle:shortVersionString="1.0.35" length="82243048" type="application/octet-stream" sparkle:edSignature="w2pzLYoR+I+tK92RU1TyOEP2z0JqXiNY2KrzxDUJoLS2hjqxRIfIZOs8bJPLjKpM0PKtW3sB8D6vaq+L0Ug/AA==">
+                <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
+            </enclosure>
+        </item>
     </channel>
 </rss>
