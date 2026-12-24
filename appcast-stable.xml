@@ -1754,5 +1754,38 @@
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.36/Observio-1.0.36-x86_64.dmg" sparkle:version="1370" sparkle:shortVersionString="1.0.36" length="82243097" type="application/octet-stream" sparkle:edSignature="g5USrBB6EBTLmpvtOLRYb3MCrN606VDlCJvySaEjDw9HXanAknDU5xtpxETycZblDW6pBJK3d4loHWitm8f0CQ=="/>
         </item>
+        <item>
+            <title>Version 1.0.37</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Fixed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Closing the player no longer crashes the app</b> on Macs that still use the older OpenGL renderer.</li>
+    <li><b>Intel Macs now get the Intel version</b> when they update. Before, Check for Updates could install the Apple silicon version, which doesn't open on an Intel Mac. If that happened to you, download the Intel version once from the website; updates work normally from then on.</li>
+    <li><b>Safer updates:</b> the part of the app that downloads and installs updates has its latest security fixes.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Thu, 24 Dec 2026 17:20:24 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.37/Observio-1.0.37-arm64.dmg" sparkle:version="1380" sparkle:shortVersionString="1.0.37" length="80293058" type="application/octet-stream" sparkle:edSignature="MTcJImPus/mLvt7fozz/a/U720XKI6holUUHb5L0rw/FIqDmmXilfzENHskxGcWQW3cJXPJd6AWRzcMFyqeADg=="/>
+        </item>
+        <item>
+            <title>Version 1.0.37</title>
+            <description><![CDATA[
+<div style="font-family:-apple-system,BlinkMacSystemFont,'SF Pro Text',sans-serif; font-size:13px; line-height:1.5;">
+  <h3 style="margin:4px 0 4px;">Fixed</h3>
+  <ul style="margin:0; padding-left:20px;">
+    <li><b>Closing the player no longer crashes the app</b> on Macs that still use the older OpenGL renderer.</li>
+    <li><b>Intel Macs now get the Intel version</b> when they update. Before, Check for Updates could install the Apple silicon version, which doesn't open on an Intel Mac. If that happened to you, download the Intel version once from the website; updates work normally from then on.</li>
+    <li><b>Safer updates:</b> the part of the app that downloads and installs updates has its latest security fixes.</li>
+  </ul>
+</div>
+            ]]></description>
+            <pubDate>Thu, 24 Dec 2026 17:20:24 +0000</pubDate>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.37/Observio-1.0.37-x86_64.dmg" sparkle:version="1380" sparkle:shortVersionString="1.0.37" length="82265149" type="application/octet-stream" sparkle:edSignature="/GwtarQCb2zoT/c2gcCnHS0fwarhvvREd+mXR8iGj+CkHFbxJboIFxy+pRFZq8siZoWljh/9xHq6kbyECjedDw=="/>
+        </item>
     </channel>
 </rss>
