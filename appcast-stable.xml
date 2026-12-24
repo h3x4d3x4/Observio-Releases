@@ -1737,9 +1737,8 @@
             ]]></description>
             <pubDate>Sat, 05 Dec 2026 00:36:33 +0000</pubDate>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.36/Observio-1.0.36-arm64.dmg" sparkle:version="1370" sparkle:shortVersionString="1.0.36" length="80292168" type="application/octet-stream" sparkle:edSignature="CuapWQh2k6tsIa4TF1aQDcdlsOVavbdcgroWjdWN/dQFvT4ZbcxxZJFtkRUwp+bF8k2Pv/qIJfiQ1iONOBUNCw==">
-                <sparkle:hardwareRequirement>arch=arm64</sparkle:hardwareRequirement>
-            </enclosure>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.36/Observio-1.0.36-arm64.dmg" sparkle:version="1370" sparkle:shortVersionString="1.0.36" length="80292168" type="application/octet-stream" sparkle:edSignature="CuapWQh2k6tsIa4TF1aQDcdlsOVavbdcgroWjdWN/dQFvT4ZbcxxZJFtkRUwp+bF8k2Pv/qIJfiQ1iONOBUNCw=="/>
         </item>
         <item>
             <title>Version 1.0.36</title>
@@ -1753,9 +1752,7 @@
             ]]></description>
             <pubDate>Sat, 05 Dec 2026 00:36:33 +0000</pubDate>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.36/Observio-1.0.36-x86_64.dmg" sparkle:version="1370" sparkle:shortVersionString="1.0.36" length="82243097" type="application/octet-stream" sparkle:edSignature="g5USrBB6EBTLmpvtOLRYb3MCrN606VDlCJvySaEjDw9HXanAknDU5xtpxETycZblDW6pBJK3d4loHWitm8f0CQ==">
-                <sparkle:hardwareRequirement>arch=x86_64</sparkle:hardwareRequirement>
-            </enclosure>
+            <enclosure url="https://github.com/h3x4d3x4/Observio-Releases/releases/download/v1.0.36/Observio-1.0.36-x86_64.dmg" sparkle:version="1370" sparkle:shortVersionString="1.0.36" length="82243097" type="application/octet-stream" sparkle:edSignature="g5USrBB6EBTLmpvtOLRYb3MCrN606VDlCJvySaEjDw9HXanAknDU5xtpxETycZblDW6pBJK3d4loHWitm8f0CQ=="/>
         </item>
     </channel>
 </rss>
